@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 
 
+## [1.3.3](https://github.com/brunowilliang/better-styled/compare/v1.3.2...v1.3.3) (2026-12-17)
+
+### Bug Fixes
+
+* teach tailwind-merge the Uniwind utilities ([9543f01](https://github.com/brunowilliang/better-styled/commit/9543f016ac08c5ded061ab43d46751ec5612ca1d))
+
 ## [1.3.2](https://github.com/brunowilliang/better-styled/compare/v1.3.1...v1.3.2) (2026-02-26)
 
 ### Bug Fixes
